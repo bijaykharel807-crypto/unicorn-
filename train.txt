@@ -1,0 +1,100 @@
+1	This movie was absolutely fantastic! I loved every minute of it.
+1	The acting was superb and the storyline was gripping from start to finish.
+1	One of the best films I have ever seen. Highly recommended!
+1	A masterpiece of modern cinema. The director did an incredible job.
+1	I was blown away by the special effects and the amazing plot twists.
+1	Brilliant performances from the entire cast. A must-watch for everyone.
+1	The film exceeded all my expectations. Truly outstanding work.
+1	I laughed, I cried, and I was entertained throughout. Perfect movie.
+1	An incredible journey from beginning to end. Simply breathtaking.
+1	The script was witty, the pacing was perfect, and the ending was satisfying.
+1	Amazing cinematography and a wonderful soundtrack made this unforgettable.
+1	This is exactly the kind of movie that reminds you why you love cinema.
+1	Phenomenal storytelling with rich characters and beautiful visuals.
+1	I have watched this three times and it gets better every time.
+1	The best thing I have seen all year. Cannot recommend it enough.
+1	Stellar cast, compelling story, and flawless direction. A true gem.
+1	Every scene was crafted with care and attention to detail. Loved it.
+1	This movie left me speechless. An absolute triumph of filmmaking.
+1	Great pacing, wonderful dialogue, and a satisfying conclusion. Bravo.
+1	I was completely engaged from the opening scene to the final credits.
+1	The chemistry between the leads was electric and very convincing.
+1	A feel-good movie that will lift your spirits and warm your heart.
+1	Superb writing and direction. This is filmmaking at its very finest.
+1	The humor was spot-on and the emotional moments hit really hard.
+1	A delightful surprise. I went in with low expectations and was amazed.
+1	The world-building was immersive and the characters were memorable.
+1	Incredibly well-made with a tight script and standout performances.
+1	One of those rare films that is both entertaining and thought-provoking.
+1	The production design was stunning and the story was deeply moving.
+1	A timeless classic in the making. Absolutely wonderful experience.
+1	This product is amazing! Works perfectly and arrived quickly.
+1	Best purchase I have made this year. Totally worth every penny.
+1	Excellent quality and fast shipping. Very happy with my order.
+1	Works exactly as described. Simple to set up and easy to use.
+1	Really impressed with the build quality. Highly recommend this item.
+1	Great value for money. Does everything I needed and more.
+1	Super fast delivery and the product exceeded my expectations completely.
+1	Fantastic product. My whole family loves it and uses it daily.
+1	Top-notch quality and great customer service. Will buy again.
+1	Very satisfied with this purchase. It is exactly what I was looking for.
+1	The food was delicious and the service was outstanding. Five stars.
+1	Best restaurant in town. The flavors were incredible and authentic.
+1	Loved every dish we ordered. Fresh ingredients and generous portions.
+1	The staff were friendly and attentive. A wonderful dining experience.
+1	Perfect atmosphere and amazing food. Will definitely come back again.
+1	The chef really knows how to cook. Every bite was pure perfection.
+1	Great ambiance, excellent cocktails, and the food was mouth-watering.
+1	Easily the best meal I have had in years. Exceptional all around.
+1	The menu had great variety and everything we tried was delicious.
+1	Service was quick, prices were fair, and the food was phenomenal.
+0	This movie was terrible. I wasted two hours of my life watching it.
+0	The plot made no sense and the acting was completely unconvincing.
+0	One of the worst films I have ever seen. Avoid at all costs.
+0	Boring, predictable, and utterly disappointing from start to finish.
+0	I fell asleep halfway through. Nothing interesting happens at all.
+0	The script was lazy and the characters were completely unlikeable.
+0	A total waste of money. I wish I had read the reviews beforehand.
+0	Poor direction and terrible special effects ruined this film for me.
+0	The story had so much potential but was executed extremely poorly.
+0	I cannot believe how bad this was. Absolutely dreadful filmmaking.
+0	The worst movie of the year without any doubt whatsoever.
+0	Wooden acting and a nonsensical story make this unbearable to watch.
+0	I was bored the entire time and the ending was deeply unsatisfying.
+0	The dialogue was cringe-worthy and the pacing was painfully slow.
+0	A complete mess of a film that fails on every single level.
+0	Do not waste your time on this. Nothing redeemable about it at all.
+0	Terrible script, poor editing, and laughably bad special effects.
+0	I left the cinema feeling cheated and very disappointed indeed.
+0	Flat characters and a predictable plot made this a chore to sit through.
+0	One of the most boring films I have ever had the misfortune to watch.
+0	This product broke after just two days of normal use. Very disappointing.
+0	Terrible quality for such a high price. Would not recommend to anyone.
+0	Arrived damaged and the customer service was unhelpful and rude.
+0	Completely useless product that does not work as described at all.
+0	Waste of money. Stopped working within a week and cannot be returned.
+0	Very poor build quality. Feels cheap and fell apart almost immediately.
+0	The product looks nothing like the photos. Totally misleading listing.
+0	Absolute garbage. Save your money and buy something else entirely.
+0	Did not work out of the box. Instructions were confusing and unclear.
+0	Overpriced and underperforms. Better alternatives available for less.
+0	The food was cold, tasteless, and took over an hour to arrive.
+0	Worst dining experience I have ever had. Will never return again.
+0	The waiter was rude and the food was overpriced for the poor quality.
+0	My order was completely wrong and nobody apologized for the mistake.
+0	The restaurant was dirty, the service slow, and the food inedible.
+0	Stale ingredients and bland flavors. Not worth the high prices at all.
+0	Long wait times, small portions, and mediocre food at best.
+0	The hygiene standards were clearly not maintained. Very concerning.
+0	Disappointing meal that left everyone at the table feeling let down.
+0	Poor service, wrong order, and the manager was completely unhelpful.
+1	Absolutely loved this experience. Everything was perfect and seamless.
+1	Could not be happier with the result. Exceeded all expectations easily.
+1	The quality is outstanding and the customer support was very helpful.
+1	Five stars all the way. Brilliant product and speedy delivery too.
+1	I am so glad I chose this. Makes my daily routine so much easier.
+0	Nothing worked as promised. A deeply frustrating experience overall.
+0	Very unhappy with this. The quality was far below what was advertised.
+0	Regret buying this completely. It caused more problems than it solved.
+0	The worst experience I have had in a very long time. Stay away.
+0	Absolutely horrible. Do not buy this under any circumstances at all.
